@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima e viagem - Descubra o clima na sua viagem</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="topo">
+        <h2>☀ Clima<span>Trip</span></h2>
+        <p>O clima ideal para sua próxima viagem</p>
+    </header>
+
+    <main class="container">
+
+        <section class="apresentacao">
+            <h1>Descubra o clima do seu próximo destino!</h1>
+            <p>Pesquise uma cidade e confira a previsão do tempo antes de viajar.</p>
+        </section>
+
+        <section class="busca">
+            <form id="formBusca">
+                <label for="cidade">Digite o nome da cidade:</label>
+
+                <div class="campo-busca">
+                    <input
+                        type="text"
+                        id="cidade"
+                        placeholder="Ex: São Paulo, Paris, Londres"
+                        required
+                    >
+
+                    <button type="submit">Buscar</button>
+                </div>
+            </form>
+
+            <button type="button" id="btnLocalizacao">
+                📍 Usar minha localização
+            </button>
+        </section>
+
+        <p id="mensagem"></p>
+
+        <section id="painel" hidden>
+
+            <div class="clima-principal">
+                <h2 id="nomeCidade">Cidade</h2>
+                <p id="dataAtual"></p>
+
+                <div class="temperatura">
+                    <span id="iconeClima">☀️</span>
+                    <strong id="temperatura">--</strong>
+                    <span>°C</span>
+                </div>
+
+                <p id="descricaoClima"></p>
+                <p id="dicaViagem"></p>
+            </div>
+
+            <div class="detalhes">
+
+                <div class="cartao">
+                    <span>🌡️</span>
+                    <p>Sensação térmica</p>
+                    <strong><span id="sensacao">--</span>°C</strong>
+                </div>
+
+                <div class="cartao">
+                    <span>💧</span>
+                    <p>Umidade do ar</p>
+                    <strong><span id="umidade">--</span>%</strong>
+                </div>
+
+                <div class="cartao">
+                    <span>💨</span>
+                    <p>Velocidade do vento</p>
+                    <strong><span id="vento">--</span> km/h</strong>
+                </div>
+
+            </div>
+
+            <section class="previsao">
+                <h2>Previsão dos próximos 5 dias</h2>
+                <div id="listaPrevisao"></div>
+            </section>
+
+        </section>
+
+        <section id="avisoInicial">
+            <h2>✈️ Sua próxima aventura começa aqui!</h2>
+            <p>Digite uma cidade para descobrir como estará o tempo por lá.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>ClimaTrip © 2026 | Dados fornecidos pela Open-Meteo</p>
+    </footer>
+
+</body>
+</html>
+
